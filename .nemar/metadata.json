@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electric light control experiment (15 subjects, 4 classes, 31 EEG ch)",
-  "description": "EEG recordings from 15 healthy participants performing a visual P300 oddball paradigm for controlling an electric light as a home appliance via a brain-computer interface. Data were acquired with 31 active EEG channels at 500 Hz while participants attended to flashing stimuli on an LCD display in a 4-class setup. Each participant completed 50 training and 30 online testing blocks. The dataset supports development and benchmarking of ERP-based BCIs and inter-subject transfer learning.",
-  "methods_description": "31-channel EEG was recorded with an actiCHamp (Brain Products) amplifier at 500 Hz, using active electrodes in the standard 10-20 layout and a linked-mastoid reference. Visual flash stimuli were presented on an LCD display with a 750 ms stimulus onset asynchrony. Each participant completed one session with 50 training and 30 online testing blocks.",
+  "description": "An EEG dataset of P300-based brain-computer interface (BCI) recordings for controlling home appliances, specifically an electric light, collected from 15 healthy participants. Thirty-one EEG channels were recorded at 500 Hz during a visual oddball paradigm with four classes (Target and NonTarget events), using 50 training and 30 testing blocks per subject. The dataset supports research on ERP-based BCIs and inter-subject transfer learning.",
+  "methods_description": "EEG was recorded with an actiCHamp (Brain Products) active-electrode system at 500 Hz from 31 channels placed according to the 10-20 system, referenced to linked mastoids. Visual flash stimuli were presented on an LCD display with a 750 ms stimulus onset asynchrony. Each participant completed one session with 50 training and 30 online testing blocks with visual feedback.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,18 +27,19 @@
       "term": "P300"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "event-related potentials"
     },
     {
-      "term": "event-related potentials"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "home appliance control"
     },
     {
-      "term": "transfer learning"
+      "term": "oddball paradigm"
     }
   ],
   "related_identifiers": [
@@ -74,16 +75,18 @@
     "eeg"
   ],
   "sizes": [
-    "1.22 GB (947 files)"
+    "2.04 GB (1877 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "2107cda13dcbf64c0c4a07e32e8466b11007fe7263e44c31b59540a837436e0e"
+  "source_hash": "bfa09ba11f5b47540eb1492914a60e21a8d8c7a30a030e5d8da94ead355aed0c"
 }
